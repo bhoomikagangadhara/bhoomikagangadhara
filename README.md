@@ -37,5 +37,5 @@ A complete billing and order management application built for hotels and restaur
 ---
 
 ### 📫 Connect with Me
-- 🌐 Portfolio: [bhoomikagangadhara.com](https://bhoomikagangadhara.com)
+ - 🌐 Portfolio: [bhoomikagangadhara.github.io](https://bhoomikagangadhara.github.io)
 - 📧 Email: bhoomikagandhara04@gmail.com
