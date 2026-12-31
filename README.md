@@ -1,33 +1,35 @@
 # Hi there, I'm Bhoomika Gangadhara 👋
 
-**Software Developer & Product Coordinator** based in Bengaluru, India. I build practical web applications, automate end-to-end QA testing, and coordinate full-stack software solutions.
+**Full-Stack Developer | 7+ yrs Freelance**  
+**Flutter • Python • React Native • ASP.NET MVC • JavaScript • Next.js • AWS • Vercel**  
+*Building scalable Web & Mobile Applications from Bengaluru, India.*
 
 ---
 
-### 🚀 Featured Project: Hotel & Restaurant Billing App
-A complete billing and order management application built for hotels and restaurants.
-- **Tech Stack:** Next.js, TypeScript, Tailwind CSS, SQLite
-- **Key Features:**
-  - Photo menu & Wi-Fi table QR ordering
-  - Kitchen display screen
-  - UPI QR billing with 58mm/80mm thermal printing support
-  - PIN-protected owner panel, Supabase backup & Razorpay payment integration
+### 🚀 Featured Projects
 
----
-
-### 💼 Other Notable Projects
+#### 🌐 Web & Enterprise Applications (Next.js / Cloud)
+- **Hotel & Restaurant Billing App:** Complete billing and order management system built with Next.js, TypeScript, Tailwind CSS & SQLite—featuring photo menus, Wi-Fi table QR ordering, kitchen display screen, UPI QR billing with 58mm/80mm thermal printing, Supabase backup & Razorpay integration.
 - **Media Flow (State News Social Media CRM):** Automated multi-platform video publishing across Facebook, Instagram, YouTube, and Dailymotion (deployed on Vercel with Neon backend).
 - **INDIRA – Mine Vehicle Traffic Management Software (Ballari District):** Coordinated software implementation, QA testing, PRD documentation, and API integration across the Lessee Portal, Purchaser Web Portal, and Lorry Owner app.
+
+#### 💼 ASP.NET MVC & AI Solutions
+- **Billing Software (ASP.NET MVC):** Custom invoicing, sales tracking, and business billing management system.
+- **Newspaper Software (ASP.NET MVC):** End-to-end management system built for newspaper publishing and distribution workflows.
+- **News Website (ASP.NET MVC):** Dynamic news portal with article publishing, categories, and responsive reader experience.
+- **School AI Bot:** Automated AI chatbot solution designed for schools to assist with student/parent inquiries and admission workflows.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
@@ -37,5 +39,5 @@ A complete billing and order management application built for hotels and restaur
 ---
 
 ### 📫 Connect with Me
- - 🌐 Portfolio: [bhoomikagangadhara.github.io](https://bhoomikagangadhara.github.io)
+- 🌐 Portfolio: [bhoomikagangadhara.github.io](https://bhoomikagangadhara.github.io)
 - 📧 Email: bhoomikagandhara04@gmail.com
