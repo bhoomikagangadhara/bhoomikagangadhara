@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm Bhoomika Gangadhara 👋</h1>
-  <h3>Full-Stack Developer | 7+ Years Freelance Experience | AI & Enterprise Software</h3>
+  <h3>Full-Stack Developer |8 + Years Freelance Experience | AI & Enterprise Software</h3>
   <p>Building scalable Web, Mobile, Billing, Media CRM & AI-Integrated Applications from Bengaluru, India.</p>
 
   <p>
