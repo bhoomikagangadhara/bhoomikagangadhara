@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Bhoomika Gangadhara 👋</h1>
   <h3>Full-Stack Developer |8 + Years Freelance Experience | AI & Enterprise Software</h3>
-  <p>Building scalable Web, Mobile, Billing, Media CRM & AI-Integrated Applications from Bengaluru, India.</p>
+  <p>Building scalable Web, Mobile, Billing, Media CRM & AI-Integrated Applications from Mysuru and  Bengaluru, India.</p>
 
   <p>
     <img src="https://img.shields.io/badge/Experience-7%2B%20Years-blue?style=for-the-badge" alt="Experience" />
